@@ -22,9 +22,16 @@ Opening a web browser just to check a function signature or read a quick doc com
 
 ### Prerequisites
 
-You need Rust and Cargo installed on your system.
+You need Rust and Cargo installed on your system. (Only for building, if you download the precompiled binary, nothing will happen)
 
-### Installation
+### Intall from github
+
+```shell
+curl -L https://github.com/wamaanachi/docsy/releases/download/0.1.2/manr-0.1.1-x86_64-Linux -o manr
+chmod +x manr
+```
+
+### Building from source
 
 Clone the repository and build from source:
 
@@ -79,4 +86,4 @@ Built for Hack Club Third Space by:
 
 - **Chish** - HTML parsing engine, AST extraction, and unit tests
 - **Wam** - Ratatui TUI, split-view layout, and pager controls
-- **Amaan** - CLI argument handling, search discovery, and cargo automation
+- **Amaan** - CLI argument handling, ~search discovery~, and cargo automation
